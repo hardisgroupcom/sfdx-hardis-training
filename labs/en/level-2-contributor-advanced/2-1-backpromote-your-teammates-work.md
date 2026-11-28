@@ -27,7 +27,7 @@ depends_on:
 
 **Level**: 2 Contributor advanced
 
-**Time**: ~30 min<!-- observed --> (observed: median 33 min, 16 learners, fastest 10 min)<!-- /observed -->
+**Time**: ~40 min<!-- observed --> (observed: median 40 min, 21 learners, fastest 12 min)<!-- /observed -->
 
 **You will**: bring a teammate's merged story into your own dev org, decide what to keep when the
 tool asks, and learn what a backpromote will never do for you.
@@ -236,7 +236,8 @@ refresh is needed. On a Monday after a week off it is worth reading before anyth
 
 #### You should now see
 
-- For Romain's story alone, **WHERE** reads **1 Pull Request in the window**
+- **WHERE** reading **0 Pull Requests in the window**: this first time, nothing is picked yet. It
+  turns to **1 Pull Request in the window** when you pick Romain's story in step 4
 
 ### 4. Choose what comes down
 
