@@ -557,13 +557,15 @@
       }
     }
   },
-  "source_rev": "4e3f39299efe1f5811884d255aa6e182e6e84aff",
+  "source_rev": "9e9be89374415def2787243b1e371d5a7a82eb8c",
   "cloudityServices": {
+    "$comment": "La boîte des services Cloudity en bas de la page d'accueil, de la page Aide, des capstones et des pages de badge (scripts/lib/cloudity-box.mjs). Les mêmes mots que le bloc des services de la documentation sfdx-hardis.",
     "title": "Gratuit ne veut pas dire seul",
     "lead": "Un pipeline de livraison doit être fiable. Cloudity développe et maintient sfdx-hardis et ce cours, et propose des services professionnels autour.",
     "contact": "Parler à un expert Cloudity",
     "contactUrl": "https://cloudity.com/fr/contactez-nous/",
     "services": "Nos services",
+    "servicesUrl": "https://sfdx-hardis.cloudity.com/salesforce-professional-services/",
     "steps": [
       {
         "title": "Mise en place",
