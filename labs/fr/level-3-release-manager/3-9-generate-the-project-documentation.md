@@ -5,7 +5,7 @@ description: "Générez une documentation lisible d'une org Salesforce non docum
 level: 3
 lab: 9
 lang: fr
-source_rev: "e5998b17f0b78701c4cdf1a9fa923061306bff0b"
+source_rev: "c7d8c99508401ae641e5a91cfd0b62a6a2a9132f"
 screenshots:
   - annotated/vscode/documentation-workbench--generate-and-deploy
 depends_on:
@@ -314,4 +314,4 @@ Welcome page > **Training: Level 3** > **Check my work**, puis choisissez le **L
 
 - [Générer la documentation](https://sfdx-hardis.cloudity.com/salesforce-project-doc-generate/)
 
-[Suite : Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches (Beta)](3-10-promote-a-subset-with-promotion-branches.md){ .md-button .md-button--primary }
+[Suite : Lab 3.10 - Promouvoir un sous-ensemble avec les promotion branches](3-10-promote-a-subset-with-promotion-branches.md){ .md-button .md-button--primary }

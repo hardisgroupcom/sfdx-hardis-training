@@ -191,7 +191,7 @@ Goal: the Backpromote panel open on `helios-dev`, computing its plan.
 #### Do
 
 1. In the **DevOps Pipeline** panel, under **Project Contribution Workflow**, click the
-   **Backpromote (Beta)** card **(1)**
+   **Backpromote** card **(1)**
 
    ![The Backpromote card of the DevOps Pipeline panel](../../_assets/annotated/vscode/pipeline-cards--backpromote.png)
 

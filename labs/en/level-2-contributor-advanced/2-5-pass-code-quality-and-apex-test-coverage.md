@@ -300,7 +300,7 @@ where monitoring gets a repository of its own.
 
 #### Why the Apex Tests tab is a different thing
 
-A Pull Request in the **DevOps Pipeline** panel can show an **Apex Tests (n) (beta)** tab. It
+A Pull Request in the **DevOps Pipeline** panel can show an **Apex Tests (n)** tab. It
 runs nothing. It picks which test classes that Pull Request's deployment will run, and it only
 appears on projects that set `enableDeploymentApexTestClasses`. Helios does not: it runs
 `RunLocalTests`, every test in the org, every time.

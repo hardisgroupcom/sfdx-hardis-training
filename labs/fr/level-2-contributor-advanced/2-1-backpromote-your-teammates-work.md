@@ -5,7 +5,7 @@ description: "Votre org de développement est en retard sur integration. Faites-
 level: 2
 lab: 1
 lang: fr
-source_rev: "249105a807819c51d488ea73cedbcfdf7eb807d9"
+source_rev: "23f11b4d28c55c305d69c18a5647bfdb89ebd405"
 screenshots:
   - annotated/vscode/sidebar-commands-custom-menu-2--training-menu
   - annotated/web/github-pr-files
@@ -202,7 +202,7 @@ Objectif : le panneau Backpromote ouvert sur `helios-dev`, en train de calculer 
 #### À faire
 
 1. Dans le panneau **DevOps Pipeline**, sous **Project Contribution Workflow**, cliquez sur la carte
-   **Backpromote (Beta)** **(1)**
+   **Backpromote** **(1)**
 
    ![La carte Backpromote du panneau DevOps Pipeline](../../_assets/annotated/vscode/pipeline-cards--backpromote.png)
 

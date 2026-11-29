@@ -5,7 +5,7 @@ description: "Menez une semaine entière de release manager Salesforce sans pas-
 level: 3
 lab: 11
 lang: fr
-source_rev: "aa893b727e44f4435ac9e8525386b20bcb39b6df"
+source_rev: "45bb8e57e497b16fb62fdc642dca801e5d1f0476"
 screenshots:
   - annotated/web/github-star-vscode-sfdx-hardis
   - annotated/vscode/welcome-custom-menu-3
@@ -268,4 +268,4 @@ personne n'a signalés.
 
 - [Guide du release manager](https://sfdx-hardis.cloudity.com/salesforce-devops-release-home/)
 - [Checklist d'installation pour un vrai projet](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/)
-- [Branches de promotion (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
+- [Branches de promotion](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)

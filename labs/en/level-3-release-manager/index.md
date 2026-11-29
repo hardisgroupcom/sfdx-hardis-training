@@ -81,7 +81,7 @@ Either route runs the same thing.
 | [3.7](3-7-hotfix-and-retrofit.md)                         | Production is broken: hotfix and retrofit                    | 30 min |
 | [3.8](3-8-monitor-your-production-org.md)                 | Monitor your production org                                  | 20 min |
 | [3.9](3-9-generate-the-project-documentation.md)          | Generate the Salesforce project documentation                | 5 min  |
-| [3.10](3-10-promote-a-subset-with-promotion-branches.md)  | Promote a subset with promotion branches (Beta)              | 1 h 30 |
+| [3.10](3-10-promote-a-subset-with-promotion-branches.md)  | Promote a subset with promotion branches                     | 1 h 30 |
 | [3.11](3-11-capstone-run-a-weekly-release-cycle.md)       | Capstone: run a weekly release cycle                         | 1 h    |
 
 ## One more org

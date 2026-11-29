@@ -4,7 +4,7 @@ description: "Tenez une pipeline CI/CD Salesforce avec sfdx-hardis : environneme
 id: l3-home
 level: 3
 lang: fr
-source_rev: "e0a12d4aa809856c1ba53446b55aa793602ba530"
+source_rev: "934362bead8c304109ee0ff4190b5d45bd810cde"
 ---
 
 # Niveau 3 - Release manager Salesforce DevOps
@@ -87,7 +87,7 @@ Les mêmes commandes sont dans la vue **SFDX HARDIS** de la barre de gauche, sou
 | [3.7](3-7-hotfix-and-retrofit.md)                         | La production est cassée : hotfix et retrofit                  | 30 min |
 | [3.8](3-8-monitor-your-production-org.md)                 | Monitorer votre org de production                              | 20 min |
 | [3.9](3-9-generate-the-project-documentation.md)          | Générer la documentation du projet Salesforce                  | 5 min  |
-| [3.10](3-10-promote-a-subset-with-promotion-branches.md)  | Promouvoir un sous-ensemble avec les promotion branches (Beta) | 1 h 30 |
+| [3.10](3-10-promote-a-subset-with-promotion-branches.md)  | Promouvoir un sous-ensemble avec les promotion branches        | 1 h 30 |
 | [3.11](3-11-capstone-run-a-weekly-release-cycle.md)       | Épreuve finale : mener un cycle de release hebdomadaire        | 1 h    |
 
 ## Une org de plus

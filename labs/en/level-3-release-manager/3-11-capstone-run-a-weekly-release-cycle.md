@@ -252,4 +252,4 @@ training repository. The labs that are hardest to follow are usually the ones no
 
 - [Release Manager Guide](https://sfdx-hardis.cloudity.com/salesforce-devops-release-home/)
 - [Setup checklist for a real project](https://sfdx-hardis.cloudity.com/salesforce-devops-setup-checklist/)
-- [Promotion branches (Beta)](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
+- [Promotion branches](https://sfdx-hardis.cloudity.com/salesforce-devops-promotion-branches/)
