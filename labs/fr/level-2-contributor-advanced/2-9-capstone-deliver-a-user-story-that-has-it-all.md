@@ -5,7 +5,7 @@ description: "Livrez une User Story Salesforce avec une dépendance à vérifier
 level: 2
 lab: 9
 lang: fr
-source_rev: "c88c35897d796bd08a19be6d273ff755e319ba84"
+source_rev: "d877cdde7677c8c79b7f7ab5a5dc9bd04378e348"
 screenshots:
   - annotated/web/github-star-megalinter
 depends_on:
@@ -221,10 +221,9 @@ d'authentification de CI correcte, pas de monitoring. Le Niveau 3, c'est le term
 ## Sur un vrai projet
 
 Tout ce que le Niveau 2 a mis sur votre route arrive aussi sur les vrais projets, en général le jour
-d'une release. [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), la société derrière sfdx-hardis et ce cours, forme les équipes
+d'une release. [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), la société derrière sfdx-hardis et ce cours, forme les équipes
 de delivery et reste joignable après la mise en production. Elle mène aussi ses propres projets
 Salesforce, d'Agentforce et Revenue Cloud à Field Service :
 [voir ce qu'elle fait](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2).
 
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../../_assets/brand/cloudity-services-fr.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2)
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../../_assets/brand/cloudity-services-fr-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-2)
+<!-- cloudity-services: capstone-2 -->

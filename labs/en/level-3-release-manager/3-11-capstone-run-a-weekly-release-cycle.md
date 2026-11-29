@@ -234,15 +234,14 @@ sign-off, not the tooling.
 ## When you would rather not do it alone
 
 You now know what a release cycle costs: somebody in the seat, every week. When nobody on your team
-can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity), the company behind sfdx-hardis and this course, sets the
+can hold it, [Cloudity](https://sfdx-hardis.cloudity.com/salesforce-professional-services/), the company behind sfdx-hardis and this course, sets the
 pipeline up, trains the team, and provides a release manager as a service. Its
 [Managed Services](https://cloudity.com/services/managed-services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3) go further and run the org for you.
 
 The same company delivers Agentforce, Data Cloud, Revenue Cloud and Field Service projects:
 [see everything Cloudity does](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3).
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=capstone-3)
+<!-- cloudity-services: capstone-3 -->
 
 ## Thank you
 

@@ -3,6 +3,10 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-11-29
+
+- The home page, the Help page, the capstones and the badge pages end on a Cloudity services box (setup, assistance, support) instead of the services banner, and link to the new Professional services page of the sfdx-hardis documentation.
+
 ## 2026-11-28
 
 - Lab 2.6: step 1 says what to do when the check goes red on `no Layout named FlowRecord-Flow Layout`, a layout `helios-dev` can have when `helios-integration` does not.
