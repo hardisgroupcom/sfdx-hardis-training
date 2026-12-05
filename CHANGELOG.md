@@ -3,6 +3,15 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-11-29
+
+- Lab 3.10 and the labs that name promotion branches, backpromote, org initialization, replacement rules or the Apex Tests tab no longer call them Beta, as sfdx-hardis no longer does.
+- The home page, the Help page, the capstones and the badge pages end on a Cloudity services box (setup, assistance, support) instead of the services banner, and link to the new Professional services page of the sfdx-hardis documentation.
+
+## 2026-11-28
+
+- Lab 2.6: step 1 says what to do when the check goes red on `no Layout named FlowRecord-Flow Layout`, a layout `helios-dev` can have when `helios-integration` does not.
+
 ## 2026-11-24
 
 - Lab 2.1: step 3 says the **WHERE** block reads 0 Pull Requests on a first backpromote, and turns to 1 once Romain's story is picked in step 4.

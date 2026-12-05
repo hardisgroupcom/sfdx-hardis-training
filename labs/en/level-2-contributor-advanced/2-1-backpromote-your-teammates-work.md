@@ -27,7 +27,7 @@ depends_on:
 
 **Level**: 2 Contributor advanced
 
-**Time**: ~40 min<!-- observed --> (observed: median 40 min, 21 learners, fastest 12 min)<!-- /observed -->
+**Time**: ~35 min<!-- observed --> (observed: median 39 min, 22 learners, fastest 12 min)<!-- /observed -->
 
 **You will**: bring a teammate's merged story into your own dev org, decide what to keep when the
 tool asks, and learn what a backpromote will never do for you.
@@ -191,7 +191,7 @@ Goal: the Backpromote panel open on `helios-dev`, computing its plan.
 #### Do
 
 1. In the **DevOps Pipeline** panel, under **Project Contribution Workflow**, click the
-   **Backpromote (Beta)** card **(1)**
+   **Backpromote** card **(1)**
 
    ![The Backpromote card of the DevOps Pipeline panel](../../_assets/annotated/vscode/pipeline-cards--backpromote.png)
 

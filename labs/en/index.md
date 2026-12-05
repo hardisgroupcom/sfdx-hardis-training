@@ -111,11 +111,8 @@ What Cloudity sells is the work on real projects:
 [Marketing Cloud](https://cloudity.com/services/marketing-engagement-and-personalization/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
 [integration](https://cloudity.com/services/salesforce-implementation-integration/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
 [Managed Services](https://cloudity.com/services/managed-services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
-and [Salesforce DevOps](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity) with the tools this course teaches.
+and [Salesforce DevOps](https://sfdx-hardis.cloudity.com/salesforce-professional-services/) with the tools this course teaches.
 
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../_assets/brand/cloudity-services-en.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home)
-[![Cloudity, Salesforce consulting: Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, Integration, Managed Services, DevOps](../_assets/brand/cloudity-services-en-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home)
-
-[Talk to Cloudity](https://cloudity.com/contact-us/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home){ .md-button }
+<!-- cloudity-services: home -->
 
 [Lire ce cours en français](../fr/index.md)

@@ -3,7 +3,7 @@ title: "Formation Salesforce DevOps gratuite et pratique"
 description: "Formation Salesforce DevOps gratuite et pratique en trois niveaux : Git, Pull Requests, pipelines CI/CD et gestion des releases avec sfdx-hardis et VS Code."
 id: home
 lang: fr
-source_rev: "d13583d01e8ee8f2ba4844313fc0c64f339712f5"
+source_rev: "411c6b52c4baecef8abb6192c87aff9e21e624de"
 ---
 
 # Formation Salesforce DevOps avec sfdx-hardis
@@ -125,11 +125,8 @@ Ce que Cloudity vend, c'est le travail sur de vrais projets :
 [Marketing Cloud](https://cloudity.com/fr/services/engagement-marketing-et-personnalisation/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
 [intégration](https://cloudity.com/fr/services/implementation-et-integration-salesforce/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
 [services managés](https://cloudity.com/fr/services/services-manages/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home),
-et [Salesforce DevOps](https://sfdx-hardis.cloudity.com/salesforce-devops-home/#get-help-from-cloudity) avec les outils que ce cours enseigne.
+et [Salesforce DevOps](https://sfdx-hardis.cloudity.com/salesforce-professional-services/) avec les outils que ce cours enseigne.
 
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr.png){ .cloudity-banner .wide-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home)
-[![Cloudity, conseil Salesforce : Agentforce, Data Cloud, Revenue Cloud, Field Service, Marketing Cloud, intégration, services managés, DevOps](../_assets/brand/cloudity-services-fr-narrow.png){ .cloudity-banner .narrow-only loading=lazy }](https://cloudity.com/fr/services/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home)
-
-[Parler à Cloudity](https://cloudity.com/fr/contactez-nous/?utm_source=sfdx-hardis-training&utm_medium=referral&utm_campaign=home){ .md-button }
+<!-- cloudity-services: home -->
 
 [Read this course in English](../en/index.md)
