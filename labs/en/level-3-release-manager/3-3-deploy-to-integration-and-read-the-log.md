@@ -126,7 +126,9 @@ You changed one component. Now read what the job actually sent.
 #### Why
 
 The list of the package is the package: on this project every deployment to `integration` sends all
-of it, whatever the diff said. The log's count of components sent will say so.
+of it, whatever the diff said, as soon as the diff holds one piece of metadata. The log's count of
+components sent will say so. A Pull Request that changes no metadata sends none: you meet one in
+step 9.
 
 That is the default, and it is worth feeling once before you learn the thing that fixes it.
 
@@ -136,7 +138,8 @@ Salesforce deployment of a mature project takes 40 minutes; a delta takes 3. The
 org has to genuinely be at the commit the pipeline thinks it is at.
 
 This project has delta off, on purpose. `useDeltaDeployment` is absent from
-`config/.sfdx-hardis.yml`, so every deployment in this course sends the full package.
+`config/.sfdx-hardis.yml`, so every deployment in this course that carries metadata sends the full
+package.
 
 The Helios app is about sixty components by now, so a full deployment costs a minute and delta would
 save nothing while adding a way for the course to fail confusingly on a missing dependency. Turn it
@@ -158,7 +161,8 @@ for turning it on.
 Goal: what Smart Deploy does, told apart from two things it does not do.
 
 "Smart Deploy" is the name of the command, not of a filter. `sf hardis:project:deploy:smart` is the
-orchestrator: it decides the package, reuses a validated deployment as a Quick Deploy when it can,
+orchestrator: it decides the package, leaves the metadata out when the Pull Request changes none,
+reuses a validated deployment as a Quick Deploy when it can,
 runs the pre and post deployment actions, translates Salesforce errors into advice, and writes the
 Pull Request comment. It is smart about the job, not about comparing your repository with the
 org component by component.
@@ -357,10 +361,14 @@ Mariia has a story made of deployment actions and no metadata.
 A green check proves less than it looks: the three actions run during the deployment job only,
 after the merge, so the check skipped them.
 
+Her Pull Request changes no metadata, so sfdx-hardis sends none to the org, in the check as after
+the merge: the check comment reads **Ready to merge into `integration`: no metadata to deploy**.
+The deployment job only runs her actions.
+
 #### You should now see
 
-- The deployment job red. The metadata deployed, then the first action failed, and sfdx-hardis
-  stopped there: the two others never ran
+- The deployment job red. It deployed no metadata and went straight to her actions: the first one
+  failed, and sfdx-hardis stopped there. The two others never ran
 
 ### 10. Read what failed, and what did not run
 
@@ -376,8 +384,9 @@ DevOps Pipeline.
    System.QueryException: List has no rows for assignment to SObject
    ```
 
-2. Open the deployment comment of her Pull Request. It opens on **⚠️ Deployed to `integration`, but
-   an action failed after the deployment**: the org has the new metadata. Under **❌ Failed action**
+2. Open the deployment comment of her Pull Request. It opens on **❌ Nothing to deploy to
+   `integration`, but a post-deployment action failed**: her Pull Request carries no metadata, so
+   nothing was deployed and the org only changed by what the actions did. Under **❌ Failed action**
    it shows the end of the script output, and under **⏸️ Not run, waiting for the failed action**
    the two others
 3. Open the Deployment Actions comment of her Pull Request. It sums it up in its verdict, **In
@@ -407,8 +416,9 @@ in her Pull Request creates it.
 The DevOps Pipeline needs the checkout and the refresh first: the panel reads the actions from the
 branch you have checked out, and Mariia's actions file reached `integration` with her merge.
 
-None of the buttons runs the deployment job again: the metadata is in the org already, and a second
-deployment would only redo what worked. The right way out depends on why each action failed:
+None of the buttons runs the deployment job again: her Pull Request carries no metadata, so the job
+only ran her actions, and running it again would only fail the same way. The right way out depends
+on why each action failed:
 
 | Why it failed                                    | Way out                       |
 |--------------------------------------------------|-------------------------------|
@@ -615,9 +625,12 @@ Something changed between the two: the org, or another deployment landing first.
 check whether somebody deployed by hand.
 
 **The log says "nothing to deploy".**
-With delta off that should not happen on this project, because the package is declared rather than
+That is expected for a Pull Request that changes no metadata, like Mariia's US-062: the log says the
+metadata deployment is skipped and the deployment actions still run. For a Pull Request that changes
+metadata it should not happen on this project, because the package is declared rather than
 computed. If it does, check that `manifest/package.xml` is still in the branch and still lists
-something.
+something. To deploy a Pull Request that changes no metadata anyway, write `FORCE_DEPLOY` in its
+title or description.
 
 **The job never started.**
 The workflow only triggers on pushes to major branches. Check that the merge really landed on

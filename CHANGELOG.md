@@ -3,6 +3,10 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-09
+
+- Lab 3.3: a Pull Request made only of deployment actions, like Mariia's US-062, no longer deploys metadata, and the lab says what its comments and its job show now.
+
 ## 2026-11-29
 
 - Lab 3.10 and the labs that name promotion branches, backpromote, org initialization, replacement rules or the Apex Tests tab no longer call them Beta, as sfdx-hardis no longer does.

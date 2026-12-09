@@ -5,7 +5,7 @@ description: "Lisez un log de déploiement sfdx-hardis, trouvez ce qu'un joker .
 level: 3
 lab: 3
 lang: fr
-source_rev: "6790a6045303551f8abc84785cccf1e9b55d2a5b"
+source_rev: "0f746ada17516651ce1ed91b76818174a6a731c4"
 screenshots:
   - annotated/vscode/pipeline-config-deployment--delta
   - annotated/vscode/orgs-manager
@@ -133,7 +133,9 @@ Vous avez modifié un composant. Lisez maintenant ce que le job a réellement en
 #### Pourquoi
 
 La liste du package, c'est cela le package : sur ce projet chaque déploiement vers `integration`
-envoie le tout, quoi qu'ait dit le diff. Le compteur de composants envoyés du log le dira.
+envoie le tout, quoi qu'ait dit le diff, dès que le diff contient une seule métadonnée. Le compteur
+de composants envoyés du log le dira. Une Pull Request qui ne modifie aucune métadonnée n'en envoie
+aucune : vous en rencontrez une à l'étape 9.
 
 C'est le comportement par défaut, et il vaut la peine de le ressentir une fois avant d'apprendre ce
 qui le corrige.
@@ -144,7 +146,8 @@ Salesforce complet d'un projet mature prend 40 minutes ; un delta en prend 3. La
 l'org doit vraiment être au commit où la pipeline la croit.
 
 Ce projet a le delta désactivé, exprès. `useDeltaDeployment` est absent de
-`config/.sfdx-hardis.yml` : chaque déploiement de ce cours envoie donc le package complet.
+`config/.sfdx-hardis.yml` : chaque déploiement de ce cours qui porte des métadonnées envoie donc le
+package complet.
 
 L'application Helios fait maintenant une soixantaine de composants : un déploiement complet coûte une
 minute et le delta n'économiserait rien tout en ajoutant une façon pour le cours d'échouer de
@@ -167,7 +170,8 @@ pour l'activer.
 Objectif : ce que fait Smart Deploy, distingué de deux choses qu'il ne fait pas.
 
 "Smart Deploy" est le nom de la commande, pas celui d'un filtre. `sf hardis:project:deploy:smart`
-est l'orchestrateur : il décide du package, réutilise un déploiement validé en Quick Deploy quand il
+est l'orchestrateur : il décide du package, laisse les métadonnées de côté quand la Pull Request
+n'en modifie aucune, réutilise un déploiement validé en Quick Deploy quand il
 le peut, lance les actions pre et post déploiement, traduit les erreurs Salesforce en conseils, et
 écrit le commentaire de la Pull Request. Il est intelligent sur le job, pas sur la comparaison
 entre votre repository et l'org composant par composant.
@@ -374,10 +378,14 @@ Mariia a une story faite d'actions de déploiement, sans métadonnées.
 Un contrôle vert prouve moins qu'il n'y paraît : les trois actions ne tournent que pendant le job de
 déploiement, après le merge, donc le contrôle les a sautées.
 
+Sa Pull Request ne modifie aucune métadonnée, donc sfdx-hardis n'en envoie aucune à l'org, ni au
+contrôle ni après le merge : le commentaire du contrôle affiche **Ready to merge into `integration`:
+no metadata to deploy**. Le job de déploiement ne lance que ses actions.
+
 #### Vous devriez voir
 
-- Le job de déploiement au rouge. Les métadonnées sont déployées, puis la première action a échoué,
-  et sfdx-hardis s'est arrêté là : les deux autres n'ont jamais tourné
+- Le job de déploiement au rouge. Il n'a déployé aucune métadonnée et est passé directement à ses
+  actions : la première a échoué, et sfdx-hardis s'est arrêté là. Les deux autres n'ont jamais tourné
 
 ### 10. Lire ce qui a échoué, et ce qui n'a pas tourné
 
@@ -393,8 +401,9 @@ commentaires et dans la DevOps Pipeline.
    System.QueryException: List has no rows for assignment to SObject
    ```
 
-2. Ouvrez le commentaire de déploiement de sa Pull Request. Il s'ouvre sur **⚠️ Deployed to
-   `integration`, but an action failed after the deployment** : l'org a les nouvelles métadonnées.
+2. Ouvrez le commentaire de déploiement de sa Pull Request. Il s'ouvre sur **❌ Nothing to deploy to
+   `integration`, but a post-deployment action failed** : sa Pull Request ne porte aucune
+   métadonnée, donc rien n'a été déployé et l'org n'a changé que par ce qu'ont fait les actions.
    Sous **❌ Failed action**, il montre la fin de la sortie du script, et sous **⏸️ Not run, waiting
    for the failed action** les deux autres
 3. Ouvrez le commentaire Deployment Actions de sa Pull Request. Il résume tout dans son verdict,
@@ -425,9 +434,9 @@ La DevOps Pipeline a d'abord besoin du pull et du rafraîchissement : le panneau
 la branche que vous avez récupérée, et le fichier d'actions de Mariia est arrivé sur `integration`
 avec son merge.
 
-Aucun des boutons ne relance le job de déploiement : les métadonnées sont déjà dans l'org, et un
-second déploiement ne ferait que refaire ce qui a marché. La bonne façon d'en sortir dépend de la
-raison de chaque échec :
+Aucun des boutons ne relance le job de déploiement : sa Pull Request ne porte aucune métadonnée, donc
+le job n'a lancé que ses actions, et le relancer ne ferait qu'échouer de la même façon. La bonne
+façon d'en sortir dépend de la raison de chaque échec :
 
 | Pourquoi elle a échoué                                   | Comment en sortir                               |
 |----------------------------------------------------------|-------------------------------------------------|
@@ -646,9 +655,13 @@ Quelque chose a changé entre les deux : l'org, ou un autre déploiement arrivé
 et vérifiez si quelqu'un a déployé à la main.
 
 **Le log dit "nothing to deploy".**
-Avec le delta désactivé, cela ne devrait pas arriver sur ce projet, parce que le package est déclaré
-et non calculé. Si cela arrive, vérifiez que `manifest/package.xml` est toujours dans la branche et
-liste toujours quelque chose.
+C'est attendu pour une Pull Request qui ne modifie aucune métadonnée, comme l'US-062 de Mariia : le
+log dit que le déploiement des métadonnées est sauté et que les actions de déploiement tournent
+quand même. Pour une Pull Request qui modifie des métadonnées, cela ne devrait pas arriver sur ce
+projet, parce que le package est déclaré et non calculé. Si cela arrive, vérifiez que
+`manifest/package.xml` est toujours dans la branche et liste toujours quelque chose. Pour déployer
+quand même une Pull Request qui ne modifie aucune métadonnée, écrivez `FORCE_DEPLOY` dans son titre
+ou sa description.
 
 **Le job n'a jamais démarré.**
 Le workflow ne se déclenche que sur les pushes vers des branches majeures. Vérifiez que le merge a
