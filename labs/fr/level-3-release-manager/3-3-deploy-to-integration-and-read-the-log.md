@@ -5,7 +5,7 @@ description: "Lisez un log de déploiement sfdx-hardis, trouvez ce qu'un joker .
 level: 3
 lab: 3
 lang: fr
-source_rev: "6790a6045303551f8abc84785cccf1e9b55d2a5b"
+source_rev: "3870c8e0f9c3245c5831b41d724cd6dc0902169e"
 screenshots:
   - annotated/vscode/pipeline-config-deployment--delta
   - annotated/vscode/orgs-manager
@@ -21,7 +21,7 @@ depends_on:
   flags: [--move-to-pr, --org-branch]
   config: [useDeltaDeployment, enableDeltaDeploymentBetweenMajorBranches, testLevel, commandsPostDeploy, movedFrom]
   panels: [pipeline, deploymentAction]
-  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions]
+  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions, salesforce-devops-config-danger-zone]
 ---
 
 # Lab 3.3 - Lire le log de déploiement, et ce que .forceignore lui cache
@@ -693,6 +693,7 @@ Welcome page > **Training: Level 3** > **Check my work**, puis choisissez le **L
 
 - [Déployer vers les orgs majeures](https://sfdx-hardis.cloudity.com/salesforce-devops-deploy-major-branches/)
 - [Les rouages de Smart Deploy](https://sfdx-hardis.cloudity.com/salesforce-devops-smart-deployment/)
+- [Les paramètres de la Danger Zone : pourquoi chacun n'est pas recommandé, et quand l'utiliser malgré tout](https://sfdx-hardis.cloudity.com/salesforce-devops-config-danger-zone/)
 - [Rattraper une action de déploiement en échec](https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions/#recover-a-failed-action)
 
 [Suite : Lab 3.4 - Trois Pull Requests pour une release : revoir l'ordre de merge](3-4-merge-colliding-pull-requests.md){ .md-button .md-button--primary }

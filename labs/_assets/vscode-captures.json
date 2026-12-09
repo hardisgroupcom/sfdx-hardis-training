@@ -98,6 +98,15 @@
         "SFDX_HARDIS_DOC_SCREENSHOTS_PROMOTION": "true"
       }
     },
+    "pipeline-config-danger-2": {
+      "gate": "promotion",
+      "file": "promotion-settings-2",
+      "state": "level3",
+      "_env_comment": "Lab 3.1 step 10 and Lab 3.10 step 1: the same Danger Zone tab scrolled to Allowed promotion steps, below Detect manual cherry-picks.",
+      "env": {
+        "SFDX_HARDIS_DOC_SCREENSHOTS_PROMOTION": "true"
+      }
+    },
     "pipeline-cards-level1": {
       "_comment": "The cards as Level 1 sees them: no feature branch and no open Pull Request yet. The default state is the Level 2 world.",
       "gate": "pipeline-cards",

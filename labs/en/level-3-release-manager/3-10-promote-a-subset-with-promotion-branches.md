@@ -9,6 +9,7 @@ source_rev: ""
 screenshots:
   - annotated/vscode/welcome-custom-menu-3
   - annotated/vscode/pipeline-config-danger--promotion-branches
+  - annotated/vscode/pipeline-config-danger-2--promotion-steps
   - annotated/vscode/pipeline-branch-modal-promotion--pick-what-goes
   - annotated/vscode/promotion-create-select--confirm
   - annotated/vscode/promotion-create-conflict--recommended
@@ -90,14 +91,18 @@ pipeline with every promotion since.
 1. Open the **DevOps Pipeline** panel, the gear menu, then **Configure Pipeline Settings**
 2. Choose the scope **Global Settings**, and open the **Danger Zone** tab
 
-   ![The Danger Zone of the Global Pipeline Settings, with the two promotion branch settings](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
+   ![The Danger Zone of the Global Pipeline Settings, with Enable promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
 
-3. Read the line at the top of that tab before anything else: *Use these settings with caution, be
-   sure to understand their impact as they drift from DevOps best practices.*
+3. Read the line at the top of that tab before anything else: *Use these settings with caution:
+   they move away from DevOps best practices.* Its **Why and when to use them** link opens the
+   page that explains each of them
 4. Check that **Enable promotion branches** **(1)** reads **Enabled**: the feature is on for
    the whole project
-5. Check that **Allowed promotion steps** **(2)** holds one row, source `uat` and target
-   `preprod`: the only step a release manager here may assemble a promotion on
+5. Scroll down past **Detect manual cherry-picks**, and check that **Allowed promotion steps**
+   **(2)** holds one row, source `uat` and target `preprod`: the only step a release manager here
+   may assemble a promotion on
+
+   ![The Danger Zone of the Global Pipeline Settings, scrolled to Allowed promotion steps](../../_assets/annotated/vscode/pipeline-config-danger-2--promotion-steps.png)
 
 #### Why
 

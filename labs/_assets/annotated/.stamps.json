@@ -133,7 +133,7 @@
   "vscode/git-retrofit-pick.png#origin-main": "fdfeb51150428f2e",
   "vscode/pipeline-branch-modal-promotion.png#pick-what-goes": "9f0fb56d98dbb756",
   "vscode/devops-pipeline-promotion.png#in-flight": "8e9d15bd91c6d719",
-  "vscode/pipeline-config-danger.png#promotion-branches": "241e2d7a9cacb2ad",
+  "vscode/pipeline-config-danger.png#promotion-branches": "fb0f6be1cd19b003",
   "vscode/promotion-create-select.png#confirm": "949d6794b704104d",
   "vscode/promotion-create-conflict.png#recommended": "8c77caa2c77ee23a",
   "vscode/promotion-create-completed.png#prompt": "08d9b1f239113830",
@@ -180,5 +180,6 @@
   "vscode/replacement-rules.png": "ed91304460213e18",
   "vscode/devops-pipeline-level3-split.png#gap": "7a90a77b0b33e612",
   "vscode/devops-pipeline-level3-split.png": "a95ec6460673f3c8",
-  "vscode/devops-pipeline-fresh.png#one-column": "01057bdc8ce96eb4"
+  "vscode/devops-pipeline-fresh.png#one-column": "01057bdc8ce96eb4",
+  "vscode/pipeline-config-danger-2.png#promotion-steps": "d0c99a96566bba5b"
 }

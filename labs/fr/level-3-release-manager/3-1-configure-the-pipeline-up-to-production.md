@@ -5,7 +5,7 @@ description: "Étendez une pipeline Salesforce à deux étages jusqu'à la produ
 level: 3
 lab: 1
 lang: fr
-source_rev: "56bb2a3a0d0f705ebc23e7489e64e8df6ac46944"
+source_rev: "2df1040c93b9061e960e621d65ea797d70ea0fb9"
 screenshots:
   - annotated/vscode/devops-pipeline-fresh--one-column
   - annotated/vscode/devops-pipeline-level3-split
@@ -22,6 +22,7 @@ screenshots:
   - annotated/vscode/pipeline-config--target-branches
   - annotated/vscode/pipeline-config-user-stories--target-branches
   - annotated/vscode/pipeline-config-danger--promotion-branches
+  - annotated/vscode/pipeline-config-danger-2--promotion-steps
   - annotated/vscode/pipeline-config-branch-merge-target
   - annotated/vscode/pipeline-cards--save-publish
   - annotated/vscode/work-save-completed
@@ -615,14 +616,18 @@ sfdx-hardis a une fonctionnalité pour cette semaine-là, les promotion branches
 
 1. Toujours dans **Pipeline Settings**, portée **Global Settings**, ouvrez l'onglet **Danger Zone**
 
-   ![La Danger Zone des Global Pipeline Settings, avec les deux réglages des promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
+   ![La Danger Zone des Global Pipeline Settings, avec Enable promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
 
-2. Lisez l'avertissement sur lequel l'onglet s'ouvre, *Use these settings with caution, be sure to
-   understand their impact as they drift from DevOps best practices* : il vaut pour chaque réglage
-   qui s'y trouve, celui-ci compris
+2. Lisez l'avertissement sur lequel l'onglet s'ouvre, *Use these settings with caution: they move
+   away from DevOps best practices* : il vaut pour chaque réglage qui s'y trouve, celui-ci compris.
+   Son lien **Why and when to use them** ouvre la page qui explique chacun d'eux
 3. Cliquez sur **Edit**
 4. Activez **Enable promotion branches** **(1)**
-5. Ajoutez une ligne à **Allowed promotion steps** **(2)** :
+5. Faites défiler au-delà de **Detect manual cherry-picks**, et ajoutez une ligne à **Allowed
+   promotion steps** **(2)** :
+
+   ![La Danger Zone des Global Pipeline Settings, défilée jusqu'à Allowed promotion steps](../../_assets/annotated/vscode/pipeline-config-danger-2--promotion-steps.png)
+
    - **Source branch** : `uat`
    - **Target branch** : `preprod`
 6. Cliquez sur **Save**

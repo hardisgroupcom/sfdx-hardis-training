@@ -22,6 +22,7 @@ screenshots:
   - annotated/vscode/pipeline-config--target-branches
   - annotated/vscode/pipeline-config-user-stories--target-branches
   - annotated/vscode/pipeline-config-danger--promotion-branches
+  - annotated/vscode/pipeline-config-danger-2--promotion-steps
   - annotated/vscode/pipeline-config-branch-merge-target
   - annotated/vscode/pipeline-cards--save-publish
   - annotated/vscode/work-save-completed
@@ -583,14 +584,18 @@ feature for that week, promotion branches, and [Lab 3.10](3-10-promote-a-subset-
 
 1. Still in **Pipeline Settings**, scope **Global Settings**, open the **Danger Zone** tab
 
-   ![The Danger Zone of the Global Pipeline Settings, with the two promotion branch settings](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
+   ![The Danger Zone of the Global Pipeline Settings, with Enable promotion branches](../../_assets/annotated/vscode/pipeline-config-danger--promotion-branches.png)
 
-2. Read the warning the tab opens on, *Use these settings with caution, be sure to understand their
-   impact as they drift from DevOps best practices*: it is there for every setting on it, this one
-   included
+2. Read the warning the tab opens on, *Use these settings with caution: they move away from DevOps
+   best practices*: it is there for every setting on it, this one included. Its **Why and when to
+   use them** link opens the page that explains each of them
 3. Click **Edit**
 4. Turn **Enable promotion branches** **(1)** on
-5. Add one row to **Allowed promotion steps** **(2)**:
+5. Scroll down past **Detect manual cherry-picks**, and add one row to **Allowed promotion steps**
+   **(2)**:
+
+   ![The Danger Zone of the Global Pipeline Settings, scrolled to Allowed promotion steps](../../_assets/annotated/vscode/pipeline-config-danger-2--promotion-steps.png)
+
    - **Source branch**: `uat`
    - **Target branch**: `preprod`
 6. Click **Save**

@@ -3,6 +3,11 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-07
+
+- Labs 3.1 and 3.10: the Danger Zone of Pipeline Settings shows its new warning line and its link to the page that explains each setting, and a second screenshot shows Allowed promotion steps, now below Detect manual cherry-picks.
+- Lab 3.3: Go deeper links the new Danger Zone settings page of the sfdx-hardis documentation.
+
 ## 2026-11-29
 
 - Lab 3.10 and the labs that name promotion branches, backpromote, org initialization, replacement rules or the Apex Tests tab no longer call them Beta, as sfdx-hardis no longer does.
