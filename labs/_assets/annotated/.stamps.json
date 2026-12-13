@@ -9,7 +9,7 @@
   "vscode/welcome.png#setup-button": "06ee73a9fd0a80d5",
   "vscode/welcome.png#training-menu": "972dd55dba8711bf",
   "vscode/setup.png": "8357ab265f34018b",
-  "vscode/orgs-manager.png": "920c5e13381d9db6",
+  "vscode/orgs-manager.png": "253f2c6827d16822",
   "vscode/devops-pipeline.png#read-it": "07ac74d71a177419",
   "vscode/devops-pipeline.png#new-user-story": "2a46493cba20950d",
   "vscode/devops-pipeline.png#settings-menu": "310cdf5b90e90562",
@@ -92,7 +92,7 @@
   "vscode/welcome-custom-menu.png": "a3da3826bc788832",
   "vscode/welcome-custom-menu-2.png": "0b456ca3fb87a2bf",
   "vscode/welcome-custom-menu-3.png": "27776fa409d6e635",
-  "vscode/orgs-manager-actions.png": "d976230d36f77205",
+  "vscode/orgs-manager-actions.png": "1502acdcdde43add",
   "vscode/configure-auth-branch.png#branch-question": "0233f30645b6bdea",
   "vscode/configure-auth-variables.png#secrets": "090f0d47243144d9",
   "vscode/sidebar-commands-custom-menu-2.png#training-menu": "de8c23c2f800822d",
@@ -133,7 +133,7 @@
   "vscode/git-retrofit-pick.png#origin-main": "fdfeb51150428f2e",
   "vscode/pipeline-branch-modal-promotion.png#pick-what-goes": "9f0fb56d98dbb756",
   "vscode/devops-pipeline-promotion.png#in-flight": "8e9d15bd91c6d719",
-  "vscode/pipeline-config-danger.png#promotion-branches": "241e2d7a9cacb2ad",
+  "vscode/pipeline-config-danger.png#promotion-branches": "fb0f6be1cd19b003",
   "vscode/promotion-create-select.png#confirm": "949d6794b704104d",
   "vscode/promotion-create-conflict.png#recommended": "8c77caa2c77ee23a",
   "vscode/promotion-create-completed.png#prompt": "08d9b1f239113830",
@@ -180,5 +180,6 @@
   "vscode/replacement-rules.png": "ed91304460213e18",
   "vscode/devops-pipeline-level3-split.png#gap": "7a90a77b0b33e612",
   "vscode/devops-pipeline-level3-split.png": "a95ec6460673f3c8",
-  "vscode/devops-pipeline-fresh.png#one-column": "01057bdc8ce96eb4"
+  "vscode/devops-pipeline-fresh.png#one-column": "01057bdc8ce96eb4",
+  "vscode/pipeline-config-danger-2.png#promotion-steps": "d0c99a96566bba5b"
 }

@@ -3,9 +3,23 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-13
+
+- Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the grip that drags an org to another place in the list, and the menu next to **New group**.
+- Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the type of each org as a colored pill.
+
+## 2026-12-12
+
+- Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the new layout, with the orgs under an **Ungrouped** header, a **New group** button and the full alias of each org.
+
 ## 2026-12-09
 
 - Lab 3.3: a Pull Request made only of deployment actions, like Mariia's US-062, no longer deploys metadata, and the lab says what its comments and its job show now.
+
+## 2026-12-07
+
+- Labs 3.1 and 3.10: the Danger Zone of Pipeline Settings shows its new warning line and its link to the page that explains each setting, and a second screenshot shows Allowed promotion steps, now below Detect manual cherry-picks.
+- Lab 3.3: Go deeper links the new Danger Zone settings page of the sfdx-hardis documentation.
 
 ## 2026-11-29
 

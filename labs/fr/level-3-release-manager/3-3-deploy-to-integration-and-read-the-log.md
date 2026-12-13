@@ -5,7 +5,7 @@ description: "Lisez un log de déploiement sfdx-hardis, trouvez ce qu'un joker .
 level: 3
 lab: 3
 lang: fr
-source_rev: "0f746ada17516651ce1ed91b76818174a6a731c4"
+source_rev: "fbe3e8159cbe237d0d307bb7ec2321854daf5246"
 screenshots:
   - annotated/vscode/pipeline-config-deployment--delta
   - annotated/vscode/orgs-manager
@@ -21,14 +21,14 @@ depends_on:
   flags: [--move-to-pr, --org-branch]
   config: [useDeltaDeployment, enableDeltaDeploymentBetweenMajorBranches, testLevel, commandsPostDeploy, movedFrom]
   panels: [pipeline, deploymentAction]
-  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions]
+  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions, salesforce-devops-config-danger-zone]
 ---
 
 # Lab 3.3 - Lire le log de déploiement, et ce que .forceignore lui cache
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~1 h 05<!-- observed --> (observé : médiane 1 h 07, 18 participants, le plus rapide 22 min)<!-- /observed -->
+**Durée** : ~1 h<!-- observed --> (observé : médiane 1 h, 19 participants, le plus rapide 22 min)<!-- /observed -->
 
 **Vous allez** : lire correctement un log de déploiement, relire une Pull Request dont le contrôle
 échoue sur un champ qui est pourtant dans son diff et trouver le fichier qui le cache, puis
@@ -706,6 +706,7 @@ Welcome page > **Training: Level 3** > **Check my work**, puis choisissez le **L
 
 - [Déployer vers les orgs majeures](https://sfdx-hardis.cloudity.com/salesforce-devops-deploy-major-branches/)
 - [Les rouages de Smart Deploy](https://sfdx-hardis.cloudity.com/salesforce-devops-smart-deployment/)
+- [Les paramètres de la Danger Zone : pourquoi chacun n'est pas recommandé, et quand l'utiliser malgré tout](https://sfdx-hardis.cloudity.com/salesforce-devops-config-danger-zone/)
 - [Rattraper une action de déploiement en échec](https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions/#recover-a-failed-action)
 
 [Suite : Lab 3.4 - Trois Pull Requests pour une release : revoir l'ordre de merge](3-4-merge-colliding-pull-requests.md){ .md-button .md-button--primary }

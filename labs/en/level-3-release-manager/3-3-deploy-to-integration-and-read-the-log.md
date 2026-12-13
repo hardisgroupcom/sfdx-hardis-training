@@ -21,14 +21,14 @@ depends_on:
   flags: [--move-to-pr, --org-branch]
   config: [useDeltaDeployment, enableDeltaDeploymentBetweenMajorBranches, testLevel, commandsPostDeploy, movedFrom]
   panels: [pipeline, deploymentAction]
-  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions]
+  docs: [salesforce-devops-deploy-major-branches, salesforce-devops-smart-deployment, salesforce-devops-work-on-user-story-deployment-actions, salesforce-devops-config-danger-zone]
 ---
 
 # Lab 3.3 - Read the deployment log, and what .forceignore hides from it
 
 **Level**: 3 Release Manager
 
-**Time**: ~1 h 05<!-- observed --> (observed: median 1 h 07, 18 learners, fastest 22 min)<!-- /observed -->
+**Time**: ~1 h<!-- observed --> (observed: median 1 h, 19 learners, fastest 22 min)<!-- /observed -->
 
 **You will**: read a deployment log properly, review a Pull Request whose check fails on a field
 that is right there in its diff and find the file that hides it, then recover post-deployment
@@ -673,6 +673,7 @@ Welcome page > **Training: Level 3** > **Check my work**, then pick **Lab 3.3**.
 
 - [Deploy to major orgs](https://sfdx-hardis.cloudity.com/salesforce-devops-deploy-major-branches/)
 - [Smart Deploy internals](https://sfdx-hardis.cloudity.com/salesforce-devops-smart-deployment/)
+- [Danger Zone settings: why each one is not recommended, and when to use it anyway](https://sfdx-hardis.cloudity.com/salesforce-devops-config-danger-zone/)
 - [Recover a failed deployment action](https://sfdx-hardis.cloudity.com/salesforce-devops-work-on-user-story-deployment-actions/#recover-a-failed-action)
 
 [Next: Lab 3.4 - Three Pull Requests in one release: review the merge order](3-4-merge-colliding-pull-requests.md){ .md-button .md-button--primary }

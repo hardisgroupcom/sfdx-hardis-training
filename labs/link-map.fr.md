@@ -61,6 +61,7 @@ so a renamed documentation page fails CI here rather than surprising a learner.
 | salesforce-devops-backpromote | https://sfdx-hardis.cloudity.com/salesforce-devops-backpromote/ |
 | salesforce-devops-clone-repository | https://sfdx-hardis.cloudity.com/salesforce-devops-clone-repository/ |
 | salesforce-devops-config-cleaning | https://sfdx-hardis.cloudity.com/salesforce-devops-config-cleaning/ |
+| salesforce-devops-config-danger-zone | https://sfdx-hardis.cloudity.com/salesforce-devops-config-danger-zone/ |
 | salesforce-devops-config-delta-deployment | https://sfdx-hardis.cloudity.com/salesforce-devops-config-delta-deployment/ |
 | salesforce-devops-config-overwrite | https://sfdx-hardis.cloudity.com/salesforce-devops-config-overwrite/ |
 | salesforce-devops-config-replacement-rules | https://sfdx-hardis.cloudity.com/salesforce-devops-config-replacement-rules/ |

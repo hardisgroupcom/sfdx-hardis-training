@@ -709,6 +709,7 @@
         "annotated/vscode/pipeline-config--target-branches",
         "annotated/vscode/pipeline-config-user-stories--target-branches",
         "annotated/vscode/pipeline-config-danger--promotion-branches",
+        "annotated/vscode/pipeline-config-danger-2--promotion-steps",
         "annotated/vscode/pipeline-config-branch-merge-target",
         "annotated/vscode/pipeline-cards--save-publish",
         "annotated/vscode/work-save-completed",
@@ -786,7 +787,8 @@
       "docs": [
         "salesforce-devops-deploy-major-branches",
         "salesforce-devops-smart-deployment",
-        "salesforce-devops-work-on-user-story-deployment-actions"
+        "salesforce-devops-work-on-user-story-deployment-actions",
+        "salesforce-devops-config-danger-zone"
       ],
       "panels": [
         "pipeline",
@@ -1089,6 +1091,7 @@
       "screenshots": [
         "annotated/vscode/welcome-custom-menu-3",
         "annotated/vscode/pipeline-config-danger--promotion-branches",
+        "annotated/vscode/pipeline-config-danger-2--promotion-steps",
         "annotated/vscode/pipeline-branch-modal-promotion--pick-what-goes",
         "annotated/vscode/promotion-create-select--confirm",
         "annotated/vscode/promotion-create-conflict--recommended",
@@ -1267,6 +1270,9 @@
         "lab-3-6"
       ],
       "salesforce-devops-smart-deployment": [
+        "lab-3-3"
+      ],
+      "salesforce-devops-config-danger-zone": [
         "lab-3-3"
       ],
       "salesforce-devops-config-delta-deployment": [
