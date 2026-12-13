@@ -6,6 +6,7 @@ a day, newest first, and a change goes under the date of the day it is made.
 ## 2026-12-13
 
 - Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the grip that drags an org to another place in the list, and the menu next to **New group**.
+- Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the type of each org as a colored pill.
 
 ## 2026-12-12
 
