@@ -3,6 +3,11 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-23
+
+- Lab 3.3: the file that deploys components only when they differ from the org is now `package-deploy-on-change-only.xml`.
+- Labs 1.5, 2.2, 2.6 and 3.3: the Deployment packages menu screenshot shows its new **Deploy On Change Only** entry.
+
 ## 2026-12-13
 
 - Labs 1.2, 1.4, 3.3 and 3.6: the Orgs Manager screenshots show the grip that drags an org to another place in the list, and the menu next to **New group**.
