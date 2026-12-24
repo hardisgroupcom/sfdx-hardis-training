@@ -5,7 +5,7 @@ description: "Lisez un log de déploiement sfdx-hardis, trouvez ce qu'un joker .
 level: 3
 lab: 3
 lang: fr
-source_rev: "3f1e31d2cfd3b530a300651220d17c6ceb68a978"
+source_rev: "d7a051914c6015dcdb9b9f4e8982065d163031a3"
 screenshots:
   - annotated/vscode/pipeline-config-deployment--delta
   - annotated/vscode/orgs-manager
@@ -180,10 +180,9 @@ entre votre repository et l'org composant par composant.
 
 Deux choses qu'on suppose souvent en faire partie et qui n'en font pas partie :
 
-- Rien ne compare chaque composant à l'org pour écarter les identiques. Il existe un mécanisme
-  optionnel qui en fait quelque chose d'approchant, `manifest/packageDeployOnChange.xml`, et il ne
-  regarde jamais que les composants listés dans ce fichier. Le fichier n'existe pas dans ce projet,
-  et il ne fait rien tant qu'il n'existe pas
+- Rien ne compare chaque composant à l'org pour écarter les identiques, sauf si vous le demandez.
+  `manifest/package-deploy-on-change-only.xml` le fait, et il ne regarde jamais que les composants
+  listés dans ce fichier. Le fichier n'existe pas dans ce projet, donc rien n'est comparé ici
 - Le nettoyage n'est pas un filtre de déploiement. Il a tourné sur la machine d'un contributeur,
   au moment du commit. L'étape 3 de la section sous le capot ci-dessous en parle
 
@@ -323,8 +322,8 @@ et le package qu'il a envoyé a été construit ainsi :
    Quand rien dans le package ne correspond à la liste, l'org n'est pas interrogée du tout, et le log le dit. Il est
    limité à sa propre liste et à rien d'autre, et un composant qu'il protège est quand même créé dans
    une org qui ne l'a pas encore
-4. **Le deploy-on-change**, si `manifest/packageDeployOnChange.xml` existe : ces composants, et eux
-   seuls, sont récupérés depuis l'org et comparés, et ceux qui n'ont pas changé sont écartés
+4. **Le deploy-on-change**, si `manifest/package-deploy-on-change-only.xml` existe : ces composants,
+   et eux seuls, sont récupérés depuis l'org et comparés, et les identiques sont écartés
 
 Les étapes 2 et 4 sont désactivées dans ce projet. L'étape 3 s'exécute, et ses lignes `[NoOverwrite]`
 sont dans le log, mais rien de ce que déploie Helios n'est encore dans sa liste : ce que Salesforce

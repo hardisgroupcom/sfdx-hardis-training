@@ -171,10 +171,9 @@ org component by component.
 
 Two things are often assumed to be part of it and are not:
 
-- Nothing compares each component with the org and drops the identical ones. There is an opt-in
-  mechanism that does something close, `manifest/packageDeployOnChange.xml`, and it only ever looks
-  at the components listed in that file. The file does not exist in this project, and it does
-  nothing unless it does
+- Nothing compares each component with the org and drops the identical ones, unless you ask for it.
+  `manifest/package-deploy-on-change-only.xml` does it, and it only ever looks at the components
+  listed in that file. The file does not exist in this project, so nothing is compared here
 - Cleaning is not a deployment filter. It ran on a contributor's machine, at commit time. Step 3
   of the under the hood section below is about that
 
@@ -308,8 +307,8 @@ and the package it sent was built like this:
    When nothing in the package matches the list, the org is not queried at all, and the log says so. It is scoped to its
    own list and nothing else, and a component it protects is still created in an org that does not
    have it yet
-4. **Deploy-on-change**, if `manifest/packageDeployOnChange.xml` exists: those components, and only
-   those, are retrieved from the org and compared, and the unchanged ones are dropped
+4. **Deploy-on-change**, if `manifest/package-deploy-on-change-only.xml` exists: those components,
+   and only those, are retrieved from the org and compared, and the identical ones are dropped
 
 Steps 2 and 4 are off in this project. Step 3 runs, and its `[NoOverwrite]` lines are in the log, but
 none of what Helios deploys is in its list yet, so what Salesforce receives is step 1.
