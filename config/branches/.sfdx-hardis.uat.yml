@@ -3,4 +3,4 @@
 # DevOps Pipeline panel: gear menu > Pipeline Settings, scope Branch: uat.
 targetUsername: test-ihxrxnek2rrr@example.com
 instanceUrl: https://test.salesforce.com
-mergeTargets: []
+mergeTargets: [preprod]
