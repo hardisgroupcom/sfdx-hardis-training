@@ -50,3 +50,10 @@ SALESFORCE_CODE_ANALYZER_APEX_DISABLE_ERRORS: false
 # network error.
 DISABLE_ERRORS_LINTERS:
   - REPOSITORY_TRIVY
+
+# v8r downloads all the schemas before it checks the first file, and there a schema
+# host that answers 503 fails the whole check, whatever --ignore-errors says. With a
+# cache of 5 seconds or less it skips that step: a schema that cannot be downloaded
+# is only reported, and a file that breaks its schema still fails the check.
+JSON_V8R_ARGUMENTS: ["--cache-ttl", "5"]
+YAML_V8R_ARGUMENTS: ["--cache-ttl", "5"]

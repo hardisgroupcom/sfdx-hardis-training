@@ -3,10 +3,16 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
-## 2026-12-23
+## 2026-12-29
 
 - Lab 3.3: the file that deploys components only when they differ from the org is now `package-deploy-on-change-only.xml`.
 - Labs 1.5, 2.2, 2.6 and 3.3: the Deployment packages menu screenshot shows its new **Deploy On Change Only** entry.
+
+## 2026-12-28
+
+- Lab 3.7: the step that starts the retrofit names the question as the screen asks it, **What type of User Story do you want to create?**.
+- Lab 3.7: the picture of the branch picker shows the name the release manager has everywhere else in the course, Romain Panda.
+- The Mega-Linter check of a Pull Request no longer fails when a file schema cannot be downloaded.
 
 ## 2026-12-13
 

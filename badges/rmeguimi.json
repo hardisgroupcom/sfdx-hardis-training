@@ -28,6 +28,34 @@
       "superbadge": false,
       "checksPassed": 9,
       "checksTotal": 9
+    },
+    {
+      "type": "Achievement",
+      "level": 2,
+      "name": "sfdx-hardis Contributor Advanced",
+      "description": "Solves deployment errors, declares deployment actions, resolves conflicts.",
+      "issuer": {
+        "name": "Cloudity",
+        "url": "https://cloudity.com",
+        "course": "https://sfdx-hardis-training.cloudity.com"
+      },
+      "issuedOn": "2026-12-28",
+      "issuedAt": "2026-12-28T22:56:33Z",
+      "evidence": [
+        {
+          "type": "Repository",
+          "url": "https://github.com/KaspOu/sfdx-hardis-training.git"
+        },
+        {
+          "type": "ClaimIssue",
+          "url": "https://github.com/hardisgroupcom/sfdx-hardis-training/issues/504"
+        }
+      ],
+      "image": "https://sfdx-hardis-training.cloudity.com/badges/img/rmeguimi-level-2.svg",
+      "bannerImage": "https://sfdx-hardis-training.cloudity.com/badges/img/banner-level-2.svg",
+      "superbadge": false,
+      "checksPassed": 26,
+      "checksTotal": 26
     }
   ],
   "trailblazer": "rmeguimi",
