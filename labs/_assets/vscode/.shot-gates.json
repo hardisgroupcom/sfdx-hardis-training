@@ -1,4 +1,10 @@
 {
+  "action-recovery-pipeline": {
+    "gate": "action-recovery"
+  },
+  "action-run-prompts": {
+    "gate": "action-recovery"
+  },
   "anonymization-config": {
     "gate": "anonymization-config"
   },
@@ -152,6 +158,9 @@
   "pipeline-branch-modal-actions": {
     "gate": "pipeline-modals"
   },
+  "pipeline-branch-modal-actions-failed": {
+    "gate": "action-recovery"
+  },
   "pipeline-branch-modal-base": {
     "gate": "pipeline-modals"
   },
@@ -217,6 +226,9 @@
   },
   "pipeline-pr-actions-list": {
     "gate": "pipeline-modals"
+  },
+  "pipeline-pr-actions-moved": {
+    "gate": "action-recovery"
   },
   "pipeline-pr-modal": {
     "gate": "pipeline-modals"

@@ -30,6 +30,13 @@
         "SFDX_HARDIS_DOC_SCREENSHOTS_BRANCH_NODE": "uat"
       }
     },
+    "pipeline-branch-modal-actions-failed": {
+      "gate": "action-recovery",
+      "_env_comment": "Lab 3.3 part 3: US-062 is merged, its post-deployment action failed in integration and stopped the two others.",
+      "env": {
+        "SFDX_HARDIS_DOC_SCREENSHOTS_ACTION_RECOVERY": "true"
+      }
+    },
     "pipeline-branch-modal-level3": {
       "gate": "pipeline-modals",
       "file": "pipeline-branch-modal",
