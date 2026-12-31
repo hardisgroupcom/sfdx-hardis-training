@@ -125,6 +125,9 @@
   "orgs-manager-actions": {
     "gate": "orgs-manager-actions"
   },
+  "package-deploy-on-change-only": {
+    "gate": "pipeline-menus"
+  },
   "package-no-overwrite": {
     "gate": "pipeline-menus"
   },

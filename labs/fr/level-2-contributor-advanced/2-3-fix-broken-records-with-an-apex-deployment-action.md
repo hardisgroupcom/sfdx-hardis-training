@@ -5,7 +5,7 @@ description: "Rendre un champ obligatoire se déploie au vert et casse les enreg
 level: 2
 lab: 3
 lang: fr
-source_rev: "4a7fb8d755e07231b465c4d1d7e14b5efb6e5fb4"
+source_rev: "fb767ffaa0268e5de7f5fedc5c173430c96ff6f3"
 screenshots:
   - annotated/vscode/pipeline-cards--my-pull-request
   - annotated/vscode/pipeline-cards--new-user-story
@@ -248,11 +248,10 @@ arrivent au même endroit.
 
 #### À faire : ouvrir votre Pull Request
 
-1. Dans le diagramme, qui s'ouvre sur **Feature branches**, votre propre branche est à côté des
-   branches majeures : votre branche de feature **(1)**, et sur la flèche qui en part la pastille
-   numérotée **(2)**. Cliquez sur la pastille
+1. Le diagramme s'ouvre sur **Pull Requests** : à sa gauche, une liste **(1)** contient les Pull
+   Requests qui visent `integration`. La vôtre est sur la première ligne **(2)**. Cliquez dessus
 
-   ![Le panneau DevOps Pipeline, avec la branche de feature et la pastille de sa Pull Request](../../_assets/annotated/vscode/pipeline-workflow-cards.png)
+   ![Le panneau DevOps Pipeline, avec votre Pull Request dans la liste des Pull Requests](../../_assets/annotated/vscode/pipeline-workflow-cards.png)
 
   !!! tip "Un autre chemin"
       Au lieu du diagramme, faites défiler jusqu'à **Project Contribution Workflow** et cliquez

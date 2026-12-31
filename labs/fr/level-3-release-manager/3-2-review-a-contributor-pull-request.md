@@ -5,7 +5,7 @@ description: "Relisez la Pull Request Salesforce d'une collègue en release mana
 level: 3
 lab: 2
 lang: fr
-source_rev: "128f333d0d345b1a5656300f80fb67b14d80d16b"
+source_rev: "e370a457a58d9e3347a7cbee4456b2b5c793be93"
 screenshots:
   - annotated/web/github-pr-files
   - annotated/vscode/pipeline-review-pr
@@ -112,11 +112,11 @@ l'étape 3.
 
 #### À faire : ouvrir la liste des composants, sans quitter VS Code
 
-1. Ouvrez le panneau **DevOps Pipeline**. Il s'ouvre sur **Feature branches** **(1)** : la branche
-   de Mariia y est, avec le numéro de sa Pull Request à côté **(2)**
-2. Cliquez sur le numéro
+1. Ouvrez le panneau **DevOps Pipeline**. Il s'ouvre sur **Pull Requests** **(1)** : la Pull
+   Request de Mariia est dans la liste à gauche du diagramme **(2)**
+2. Cliquez sur sa ligne
 
-   ![Le panneau DevOps Pipeline, avec la Pull Request de Mariia à côté de sa branche](../../_assets/annotated/vscode/pipeline-review-pr.png)
+   ![Le panneau DevOps Pipeline, avec la Pull Request de Mariia dans la liste des Pull Requests](../../_assets/annotated/vscode/pipeline-review-pr.png)
 
 3. La fenêtre de la Pull Request s'ouvre. Sur son onglet **Validation**, cliquez sur **Files**
    **(1)**, puis sur `deployment-components.csv` **(2)**. Votre numéro n'est pas `#64`
