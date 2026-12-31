@@ -5,7 +5,7 @@ description: "Étendez une pipeline Salesforce à deux étages jusqu'à la produ
 level: 3
 lab: 1
 lang: fr
-source_rev: "80dc75c2e8a73ace46a6fe789bee127388cf63b4"
+source_rev: "d3fb239afcfe0351c9ede3f136048cd38b148329"
 screenshots:
   - annotated/vscode/devops-pipeline-fresh--one-column
   - annotated/vscode/devops-pipeline-level3-split
@@ -42,7 +42,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~40 min<!-- observed --> (observé : médiane 40 min, 18 participants, le plus rapide 12 min)<!-- /observed -->
+**Durée** : ~35 min<!-- observed --> (observé : médiane 38 min, 19 participants, le plus rapide 12 min)<!-- /observed -->
 
 **Vous allez** : transformer une pipeline à deux étages en une pipeline à quatre étages qui atteint la
 production, donner aux deux nouveaux étages leur org et un identifiant avec lequel un vrai projet peut

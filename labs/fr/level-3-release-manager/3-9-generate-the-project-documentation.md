@@ -5,7 +5,7 @@ description: "Générez une documentation lisible d'une org Salesforce non docum
 level: 3
 lab: 9
 lang: fr
-source_rev: "7137ee5c95b12d722f0095166976d4dc5385a013"
+source_rev: "02905695b948dc557a15ad94879ce65ed415e5c0"
 screenshots:
   - annotated/vscode/documentation-workbench--generate-and-deploy
 depends_on:
@@ -20,7 +20,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~10 min<!-- observed --> (observé : médiane 10 min, 17 participants, le plus rapide 5 min)<!-- /observed -->
+**Durée** : ~10 min<!-- observed --> (observé : médiane 11 min, 18 participants, le plus rapide 5 min)<!-- /observed -->
 
 **Vous allez** : produire une documentation lisible d'une org que personne n'a documentée depuis deux
 ans, à partir des sources que vous avez déjà.

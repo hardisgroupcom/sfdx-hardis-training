@@ -5,7 +5,7 @@ description: "Livrez un hotfix Salesforce de preprod vers la production quand la
 level: 3
 lab: 7
 lang: fr
-source_rev: "6ba6848c90538684346b67fb1037976585cea7af"
+source_rev: "1e46c18083055a74922458727a7e2999be633e39"
 screenshots:
   - annotated/salesforce/validation-rule
   - annotated/vscode/welcome-custom-menu-3
@@ -31,7 +31,7 @@ depends_on:
 
 **Niveau** : 3 Release Manager
 
-**Durée** : ~30 min<!-- observed --> (observé : médiane 31 min, 19 participants, le plus rapide 13 min)<!-- /observed -->
+**Durée** : ~30 min<!-- observed --> (observé : médiane 33 min, 20 participants, le plus rapide 13 min)<!-- /observed -->
 
 **Vous allez** : mener une formule cassée de la production jusqu'à un correctif en ligne, puis
 ramener ce correctif dans la pipeline pour que rien ne le défasse.

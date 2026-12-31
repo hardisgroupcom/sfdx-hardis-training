@@ -42,7 +42,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~40 min<!-- observed --> (observed: median 40 min, 18 learners, fastest 12 min)<!-- /observed -->
+**Time**: ~35 min<!-- observed --> (observed: median 38 min, 19 learners, fastest 12 min)<!-- /observed -->
 
 **You will**: turn a two-stage pipeline into a four-stage one that reaches production, give the two
 new stages their org and a credential a real project can live with, and publish all of it the way

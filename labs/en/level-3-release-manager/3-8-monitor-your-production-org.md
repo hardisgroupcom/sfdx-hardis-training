@@ -23,7 +23,7 @@ depends_on:
 
 **Level**: 3 Release Manager
 
-**Time**: ~10 min<!-- observed --> (observed: median 12 min, 19 learners, fastest 5 min)<!-- /observed -->
+**Time**: ~10 min<!-- observed --> (observed: median 12 min, 20 learners, fastest 5 min)<!-- /observed -->
 
 **You will**: set up nightly monitoring on production, read its first report, and decide what is
 worth being told about.
