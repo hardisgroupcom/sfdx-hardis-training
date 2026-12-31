@@ -106,11 +106,11 @@ cannot do for you, which is step 3.
 
 #### Do: open the list of components, without leaving VS Code
 
-1. Open the **DevOps Pipeline** panel. It opens on **Feature branches** **(1)**: Mariia's Pull Request
+1. Open the **DevOps Pipeline** panel. It opens on **Pull Requests** **(1)**: Mariia's Pull Request
    is in the list on the left of the diagram **(2)**
 2. Click its row
 
-   ![The DevOps Pipeline panel, with Mariia's Pull Request in the list of feature branches](../../_assets/annotated/vscode/pipeline-review-pr.png)
+   ![The DevOps Pipeline panel, with Mariia's Pull Request in the list of Pull Requests](../../_assets/annotated/vscode/pipeline-review-pr.png)
 
 3. The window of the Pull Request opens. On its **Validation** tab, click **Files** **(1)**, then
    `deployment-components.csv` **(2)**. Your number is not `#64`

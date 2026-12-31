@@ -5,7 +5,7 @@ description: "Inscrivez-vous à une org Salesforce Developer Edition gratuite, p
 level: 1
 lab: 2
 lang: fr
-source_rev: "bad4e542c59c064cc45afa70e12207d900cab3d6"
+source_rev: "3061d6e819e9a054658c3d33430524534d90af3d"
 screenshots:
   - annotated/web/sf-signup
   - annotated/web/gh-cli-download
@@ -654,7 +654,7 @@ VS Code propose trois réponses :
 - L'icône passée du gris à la couleur, et son infobulle **Connected to GitHub**
 - Ce que le panneau ne pouvait pas montrer avant : les Pull Requests sur vos branches
 - Toujours au-dessus du diagramme, comme avant la connexion : le sélecteur entre **Major branches**,
-  **Feature branches** et **Dev orgs**
+  **Pull Requests** et **Dev orgs**
 
 ### 8. Regarder la pipeline avant de toucher à quoi que ce soit
 
