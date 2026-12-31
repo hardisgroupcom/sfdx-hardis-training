@@ -25,19 +25,15 @@
     "pipeline-branch-modal-uat": {
       "gate": "pipeline-modals",
       "file": "pipeline-branch-modal",
-      "_env_comment": "The window of uat, which has no merge target before Level 3, so it shows its go-lives: the point is the uat box in devops-pipeline.png.",
+      "_env_comment": "The window of uat, which has no merge target before Level 3, so it shows its go-lives.",
       "env": {
-        "SFDX_HARDIS_DOC_SCREENSHOTS_BRANCH_NODE": "1343,518"
+        "SFDX_HARDIS_DOC_SCREENSHOTS_BRANCH_NODE": "uat"
       }
     },
     "pipeline-branch-modal-level3": {
       "gate": "pipeline-modals",
       "file": "pipeline-branch-modal",
-      "state": "level3",
-      "_env_comment": "The level3 diagram is laid out differently: the point is the integration box in devops-pipeline-level3.png, in window pixels.",
-      "env": {
-        "SFDX_HARDIS_DOC_SCREENSHOTS_BRANCH_NODE": "880,473"
-      }
+      "state": "level3"
     },
     "devops-pipeline-promotion": {
       "gate": "promotion",
@@ -52,7 +48,7 @@
       "gate": "promotion",
       "file": "promotion-branch-modal",
       "state": "level3",
-      "_env_comment": "Lab 3.10 step 4: the uat window with its checkbox column, five stories waiting, US-061, US-059 and US-057 ticked and the two others left alone. The uat node of the level3 diagram and the rows to tick come from promotionNode and promotionRows of the helios universe fixture.",
+      "_env_comment": "Lab 3.10 step 4: the uat window with its checkbox column, five stories waiting, US-061, US-059 and US-057 ticked and the two others left alone. The rows to tick come from promotionRows of the helios universe fixture.",
       "env": {
         "SFDX_HARDIS_DOC_SCREENSHOTS_PROMOTION": "true"
       }

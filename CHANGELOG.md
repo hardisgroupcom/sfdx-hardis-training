@@ -3,6 +3,10 @@
 What changed in the course, for learners and trainers. The course has no versions: each section is
 a day, newest first, and a change goes under the date of the day it is made.
 
+## 2026-12-31
+
+- Labs 1.2, 1.6, 2.3, 3.2 and 3.3: the steps and screenshots follow the new DevOps Pipeline diagram, where the feature branches are in lists and the legend opens with a button.
+
 ## 2026-12-30
 
 - Lab 1.2: the GitHub connection of the DevOps Pipeline offers a third answer, the login of the GitHub CLI.

@@ -5,7 +5,7 @@ description: "Lisez un log de déploiement sfdx-hardis, trouvez ce qu'un joker .
 level: 3
 lab: 3
 lang: fr
-source_rev: "7c4fb3b04ad7b7a62e11219aef5ca1eabdb7025a"
+source_rev: "e3b8cdc197962628d3adaa562068969e2100affa"
 screenshots:
   - annotated/vscode/pipeline-config-deployment--delta
   - annotated/vscode/orgs-manager
@@ -62,8 +62,8 @@ Rappel : [Lab 3.2](3-2-review-a-contributor-pull-request.md)
 
   !!! tip "Un autre chemin"
       Depuis VS Code : le panneau **DevOps Pipeline** pose le job sur la flèche entre
-      `integration` et son org **(1)**, coloré selon son statut, et la légende sous le
-      diagramme **(2)** dit ce que signifie chaque couleur. Cliquez sur le marqueur pour ouvrir
+      `integration` et son org **(1)**, coloré selon son statut, et le bouton
+      **Legend** **(2)** dit ce que signifie chaque couleur. Cliquez sur le marqueur pour ouvrir
       l'exécution.
 
       ![Le panneau DevOps Pipeline, avec le statut du déploiement sur la flèche vers l'org](../../_assets/annotated/vscode/devops-pipeline--deployment-status.png)

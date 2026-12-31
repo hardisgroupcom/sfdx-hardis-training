@@ -61,8 +61,8 @@ Refresher: [Lab 3.2](3-2-review-a-contributor-pull-request.md)
 
   !!! tip "Another way in"
       From VS Code: the **DevOps Pipeline** panel puts the job on the arrow between
-      `integration` and its org **(1)**, coloured with its status, and the legend under the
-      diagram **(2)** says what each colour means. Click the marker to open the run.
+      `integration` and its org **(1)**, coloured with its status, and the **Legend**
+      button **(2)** says what each colour means. Click the marker to open the run.
 
       ![The DevOps Pipeline panel, with the deployment status on the arrow to the org](../../_assets/annotated/vscode/devops-pipeline--deployment-status.png)
 

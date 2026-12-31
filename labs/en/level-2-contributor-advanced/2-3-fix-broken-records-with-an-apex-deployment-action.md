@@ -244,10 +244,10 @@ same place.
 
 #### Do: open your Pull Request
 
-1. In the diagram, which opens on **Feature branches**, your own branch sits beside the major ones:
-   your feature branch **(1)**, and on the arrow leaving it the numbered badge **(2)**. Click the badge
+1. The diagram opens on **Feature branches**: on its left, a list **(1)** holds the Pull Requests that
+   target `integration`. Yours is the first row **(2)**. Click it
 
-   ![The DevOps Pipeline panel, with the feature branch and the badge of its Pull Request](../../_assets/annotated/vscode/pipeline-workflow-cards.png)
+   ![The DevOps Pipeline panel, with your Pull Request in the list of feature branches](../../_assets/annotated/vscode/pipeline-workflow-cards.png)
 
   !!! tip "Another way in"
       Instead of the diagram, scroll to **Project Contribution Workflow** and click the **My Pull

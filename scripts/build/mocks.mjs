@@ -111,18 +111,12 @@ writeJson(path.join(OUT, "universe.json"), {
   // The branch the contribution cards and the deployment action editors are
   // captured from: it is the one carrying the Level 2 deployment actions.
   featureBranch: "features/US-024-crew-size-required",
-  // Where the "integration" node lands in the diagram, for the click that opens
-  // its window. Mermaid lays it out from the branches this universe carries, so
-  // it moves whenever they change, and the click then hits empty canvas.
-  branchNode: "1063,580",
   // The promotion branches variant of the run (SFDX_HARDIS_DOC_SCREENSHOTS_PROMOTION)
   // shows Lab 3.10: the uat window with its checkbox column, five User Stories
   // waiting there, and the promotion carrying three of them drawn on the uat to
-  // preprod arrow. The node is the uat one of the level3 diagram, which is laid
-  // out differently from the one above, and the rows are the checkboxes of the
+  // preprod arrow. The rows are the checkboxes of the
   // first, third and fourth stories from the top (US-061, US-059, US-057).
   promotionBranch: "promotion/uat/preprod/2026-09-24-0930",
-  promotionNode: "1073,430",
   promotionRows: "531,353;531,513;531,593",
   // The file the conflict editor shot opens: the Panel Batch layout as
   // hardis:project:promotion:create committed it, markers included. The files

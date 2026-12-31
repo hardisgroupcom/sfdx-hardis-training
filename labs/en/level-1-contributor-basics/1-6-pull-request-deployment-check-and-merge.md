@@ -393,7 +393,7 @@ Merging into `integration` starts a second job, and this one is not a check: it 
 
 1. Go back to VS Code and open the **DevOps Pipeline** panel. Look at the pill **(1)** on the
    arrow from the `integration` branch to its org: while the deployment runs, that pill says so and
-   pulses. The legend under the diagram **(2)** says what each colour means
+   pulses. The **Legend** button **(2)** says what each colour means
 
    ![The DevOps Pipeline panel, with the deployment status on the arrow to the org](../../_assets/annotated/vscode/devops-pipeline--deployment-status.png)
 

@@ -5,7 +5,7 @@ description: "Ouvrez une Pull Request GitHub, lisez le contrôle de déploiement
 level: 1
 lab: 6
 lang: fr
-source_rev: "0d6e76c83115291fd9b31d60adeecae35d36bb3b"
+source_rev: "180ab52c7aeb4a2e8c852c8747ab1b8101985834"
 screenshots:
   - annotated/web/github-pr-checks
   - annotated/web/github-pr-comment
@@ -407,8 +407,7 @@ pour de vrai.
 
 1. Revenez dans VS Code et ouvrez le panneau **DevOps Pipeline**. Regardez la pastille **(1)** sur
    la flèche qui va de la branche `integration` vers son org : pendant le déploiement, cette
-   pastille le dit et clignote. La légende sous le diagramme **(2)** dit ce que chaque couleur
-   signifie
+   pastille le dit et clignote. Le bouton **Legend** **(2)** dit ce que chaque couleur signifie
 
    ![Le panneau DevOps Pipeline, avec le statut du déploiement sur la flèche vers l'org](../../_assets/annotated/vscode/devops-pipeline--deployment-status.png)
 
