@@ -6,6 +6,7 @@ a day, newest first, and a change goes under the date of the day it is made.
 ## 2026-12-31
 
 - Labs 1.2, 1.6, 2.3, 3.2 and 3.3: the steps and screenshots follow the new DevOps Pipeline diagram, where the Pull Requests are in lists and the legend opens with a button.
+- Every lab that shows the DevOps Pipeline: the screenshots have the pictures of the users instead of their initials, and icons on the view buttons.
 
 ## 2026-12-30
 
